@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+  <title>Ma reconversion</title>
+    <h1>Je m'appelle France,infirmière de nuit en reconversion développeur web</h1>
+    <p>Ceci est ma première page</p>
+    <p>J'apprends seule grace à l'IA</p>
+    <h2> Mes objectifs</h2>
+    <ul>
+      <li>apprendre au début grace à l'IA</li>
+      <li>Mettre mon dossier d'apprentissqge sur github </li>
+      <p> 
+      <a href=“https://mozilla.org“ target=“blank“voir le site MDN</a>
+      <img href=“https://picsum.photo:400/250“ alt=“le-reve-sous-la-mer >
+    </ul>
+  </body>
+</html>
