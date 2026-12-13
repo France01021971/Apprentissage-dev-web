@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+     <title>Je débute</title>
+  </head>
+  <body>
+<h1>Les fruits</h1>
+    <p></p>Les fruits rouges</h2>
+    <p>Classement liste non ordonnee,<br>En premier lieu</p>
+    <ul>
+      <li>un gros fruit <em>la peche</em></li>
+      <li>un fruit moyen <mark>la fraise</mark></li>
+      <li>un petit fruit <strong>La groseille</strong></li>
+    </ul>
+    <p></p>Classement liste ordonnee<br>En seconde partie </p>
+    <ol>
+      <li>collecter
+      <li>selectionner</li>
+      <li>trier</li>
+    </ol>
+  </body>
+</html>
