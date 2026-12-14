@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="fr“>
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pen</title>
+  </head>
+  <meta charset=“utf-8“>
+  <title>Les oiseaux</title>
+  <body>
+    <h1>Les oiseaux du monde</h1>
+      <h2>Les oiseaux d'europe</h2>
+          <p>Il existe plus de 900 especes d'oiseaux</p>
+          <p>Chacun a son endroit prefere</p>
+  <a href=“https://fr.wikipedia.org/“>
+    visiter le site
+  </a>
+  </body>
+</html>
