@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="frQ">
+  <head>
+    <meta charset="UTF-8">
+    <title>Mon codage avec lien</title>
+  </head>
+  <body>
+  <h1>Ma premiere page</h1>
+     <p>Bienvenue sur mon site</p>
+        <a href =" #formulaire"> aller au formulaire</a>
+  <h1>Ma page contact</h1>
+     <p>Voici quelques informations.</p>
+  <h2> id=" formulaire"> Mon formulaire</h2>
+     <p> tu es arrive a la bonne partie</p>
+  </body>
+</html>
